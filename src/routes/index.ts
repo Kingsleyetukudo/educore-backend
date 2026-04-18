@@ -1,0 +1,43 @@
+import { Router } from "express";
+import attendanceRouter from "../modules/attendance/attendance.routes";
+import auditRouter from "../modules/audit/audit.routes";
+import authRouter from "../modules/auth/auth.routes";
+import calendarRouter from "../modules/calendar/calendar.routes";
+import classesRouter from "../modules/classes/classes.routes";
+import dashboardRouter from "../modules/dashboard/dashboard.routes";
+import libraryRouter from "../modules/library/library.routes";
+import messagesRouter from "../modules/messages/messages.routes";
+import noticeRouter from "../modules/notice/notice.routes";
+import parentsRouter from "../modules/parents/parents.routes";
+import paymentsRouter from "../modules/payments/payments.routes";
+import resultsRouter from "../modules/results/results.routes";
+import schoolsRouter from "../modules/schools/schools.routes";
+import studentsRouter from "../modules/students/students.routes";
+import subscriptionsRouter from "../modules/subscriptions/subscriptions.routes";
+import teachersRouter from "../modules/teachers/teachers.routes";
+import uploadsRouter from "../modules/uploads/uploads.routes";
+import usersRouter from "../modules/users/users.routes";
+
+const apiRouter = Router();
+
+apiRouter.use("/attendance", attendanceRouter);
+apiRouter.use("/audit", auditRouter);
+apiRouter.use("/auth", authRouter);
+apiRouter.use("/calendar", calendarRouter);
+apiRouter.use("/classes", classesRouter);
+apiRouter.use("/dashboard", dashboardRouter);
+apiRouter.use("/library", libraryRouter);
+apiRouter.use("/messages", messagesRouter);
+apiRouter.use("/notice", noticeRouter);
+apiRouter.use("/notices", noticeRouter);
+apiRouter.use("/parents", parentsRouter);
+apiRouter.use("/payments", paymentsRouter);
+apiRouter.use("/results", resultsRouter);
+apiRouter.use("/schools", schoolsRouter);
+apiRouter.use("/students", studentsRouter);
+apiRouter.use("/subscriptions", subscriptionsRouter);
+apiRouter.use("/teachers", teachersRouter);
+apiRouter.use("/uploads", uploadsRouter);
+apiRouter.use("/users", usersRouter);
+
+export default apiRouter;
